@@ -1,0 +1,163 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(197, 194, 194);
+}
+#az{
+    background-color: rgb(227, 224, 224);
+    width: 1450px;
+    margin-left: 35px;
+    margin-top: 30px;
+    height: 1100px;
+    margin-bottom: 30px;
+}
+#aa{
+    
+    height: 60px;
+    margin-left: 120px;
+    
+    display: flex;
+}
+.aa1{
+    
+    height: 40px;
+    width: 90%;
+    color: black;
+}
+.aa1:hover{
+    color: purple;
+}
+.aa2{
+   margin-top: 30px;
+    height: 30px;
+    width: 5%;
+    background-color: rgba(6, 90, 121, 0.486);
+    border-radius: 10px;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+    display: flex;
+}
+.aa2 p{
+    margin-bottom: 10px;
+}
+.aa2:hover{
+    background-image: linear-gradient(to bottom right, rgb(166, 0, 185) , rgb(125, 175, 190));
+}
+.aa2 a{
+    text-decoration: none;
+    color: black
+}
+#ab{
+    display: flex;
+    margin-left: 50px;
+
+}
+.ab1{
+    height: 50px;
+    width: 100px;
+    margin-left: 70px;
+    color: rgb(0, 0, 0);
+}
+.ab1 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.ab1 a:hover{
+    color:purple;
+}
+.ab1:hover{
+    color: purple;
+}
+#ac{
+    width: 600px;
+    margin-left: 115px;
+   
+}
+#ad{
+    width: 1400px;
+    height: 400px;
+    margin-left: 65px;
+}
+#ad1{
+    width: 1400px;
+    height: 50px;
+    color: rgb(0, 0, 0);
+    margin-left: 55px;
+}
+#ad1:hover{
+color: rgb(0, 0, 0);
+}
+#ad2{
+    width: 1220px;
+    height: 300px;
+    display: flex;
+    background-color: rgb(152, 151, 151);
+    margin-left: 60px;
+}
+.ad3{
+    height: 280px;
+    width: 280px;
+    border-radius: 20px;
+ 
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+    display: flex;
+    margin-top: 10px;
+    margin-left: 20px;
+    overflow: hidden;
+
+}
+#ae{
+    width: 1220px;
+    height: 50px;
+    background-color: rgb(227, 224, 224);
+    display: flex;
+    margin-left: 60px;
+    color: black;
+}
+.ae1{
+    margin-left: 120px;
+}
+.ae2{
+    margin-left: 250px;
+}
+.ae3{
+    margin-left: 250px;
+}
+.ae4{
+    margin-left: 210px;
+}
+#af{
+    width: 1400px;
+    height: 400px;
+    margin-left: 65px;
+    margin-top: 50PX;
+}
+#af1{
+    width: 1400px;
+    height: 50px;
+    color: rgb(0, 0, 0);
+    margin-left: 55px;
+}
+#af1:hover{
+    color: rgb(0, 0, 0);
+}
+.ag1{
+    margin-left: 150px;
+}
+.ag2{
+    margin-left: 200px;
+}
+.ag3{
+    margin-left: 240px;
+}
+.ag4{
+    margin-left: 250px;
+}
+#ag{
+    display: flex;
+}

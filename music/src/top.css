@@ -1,0 +1,88 @@
+body{
+    padding: 0;
+    margin: 0;
+     background-color: rgb(197, 194, 194);
+}
+#eb{
+     background-color: rgb(227, 224, 224);
+    width: 1450px;
+    margin-left: 35px;
+    margin-top: 30px;
+    height: 1100px;
+    margin-bottom: 30px;
+}
+#ea{
+    display: flex;
+    margin-top: 50px;
+    width: 100%;
+   
+}
+.ea1{
+   align-items: center;
+   align-content: center;
+   justify-content: center;
+   justify-items: center;
+   width: 60%;
+   
+
+    display: flex;
+    
+}
+.ea2{
+    margin-right: 500px;
+    margin-top: 20px;
+    color: rgb(0, 0, 0);
+   
+}
+.ea2:hover{
+    color: purple;
+}
+.ea3{
+   
+    display: flex;
+    width: 40%;
+    margin-left: 100px;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+}
+.ea4{
+    margin-left: 100px;
+    color: rgb(0, 0, 0);
+    
+}
+.ea4 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.ea4 a:hover{
+    color: purple;
+}
+.ea5{
+    margin-right: 20px;
+}
+#ea6{
+    margin-left: 70px;
+}
+#ea7{
+    margin-left: 70px;
+    margin-top: 50px;
+    border-radius: 20px;
+    width: 700px;
+    height: 30px;
+}
+#ea8{
+    margin-left: 70px;
+    width: 700px;
+    height: auto;
+   
+}
+.ea9{
+    display: flex;
+   margin-top: 20px;
+       background-color: rgb(197, 194, 194);
+}
+.ea4:hover{
+    color: purple;
+}

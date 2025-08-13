@@ -1,0 +1,88 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(197, 194, 194);
+}
+#db{
+     background-color: rgb(227, 224, 224);
+    width: 1450px;
+    margin-left: 35px;
+    margin-top: 30px;
+    height: 1100px;
+    margin-bottom: 30px;
+}
+#da{
+    display: flex;
+    margin-top: 50px;
+    width: 100%;
+   
+}
+.da1{
+   align-items: center;
+   align-content: center;
+   justify-content: center;
+   justify-items: center;
+   width: 60%;
+   
+
+    display: flex;
+    
+}
+.da2{
+    margin-right: 500px;
+    margin-top: 20px;
+    color: rgb(0, 0, 0);
+   
+}
+.da2:hover{
+    color: purple;
+}
+.da3{
+   
+    display: flex;
+    width: 40%;
+    margin-left: 100px;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+}
+.da4{
+    margin-left: 100px;
+    color: rgb(0, 0, 0);
+    
+}
+.da4 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.da4 a:hover{
+    color: purple;
+}
+.da5{
+    margin-right: 20px;
+}
+#da6{
+    margin-left: 70px;
+}
+#da7{
+    margin-left: 70px;
+    margin-top: 50px;
+    border-radius: 20px;
+    width: 700px;
+    height: 30px;
+}
+#da9{
+    margin-left: 70px;
+    width: 700px;
+    height: auto;
+   
+}
+.da10{
+    display: flex;
+   margin-top: 20px;
+   background-color: rgb(197, 194, 194);
+}
+.da4:hover{
+    color: purple;
+}

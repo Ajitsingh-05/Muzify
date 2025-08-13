@@ -1,0 +1,109 @@
+body{
+  background-color: rgb(197, 194, 194);
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  justify-items: center;
+  display: flex;
+}
+#ca{
+  height: 600px;
+  width: 600px;
+  background-image: linear-gradient(to bottom right,rgb(0, 0, 0),rgb(13, 10, 34));
+  border-radius: 30px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  
+}
+#ca1{
+  width: 100%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  justify-items: center;
+  margin-top: 30px;
+
+}
+.ca2{
+  font-size: xx-large;
+  color: white;
+  margin-left: 20px;
+ 
+}
+.ca2:hover{
+  color: purple
+}
+
+
+
+#ca4{
+  width: 400px; 
+  height: 50px;
+  background-color: rgb(99, 99, 99);
+  margin-left: 100px;
+  border-radius: 20px;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  align-content: center;
+  display: flex;
+}
+#ca4:hover{
+ background-color: purple;
+}
+#ca5{
+  width: 400px; 
+  height: 50px;
+ background-color: rgb(99, 99, 99);
+ margin-left: 100px;
+  margin-top: 10px;
+  border-radius: 20px;
+}
+#ca5:hover{
+  background-color: purple;
+}
+#ca6{
+  width: 400px; 
+  height: 50px;
+  background-color: rgb(120, 203, 233);
+  margin-left: 100px;
+  margin-top: 10px;
+  border-radius: 20px;
+}
+#ca6:hover{
+     background-color: purple;
+}
+#ca7{
+  width: 400px; 
+  height: 50px;
+   background-color: white;
+  margin-left: 100px;
+  margin-top: 70px;
+  border-radius: 20px;
+}
+#ca7:hover{
+    background-color: purple;
+}
+#ca8{
+  width: 400px; 
+  height: 50px;
+   background-color: white;
+  margin-left: 100px;
+  margin-top: 10px;
+  border-radius: 20px;
+}
+#ca8:hover{
+ background-color: purple;
+}
+span{
+  color: blue;
+}
+#ca9{
+  margin-left: 200px;
+  margin-top: 30px;
+}
+.ca10{
+  color: white;
+}
